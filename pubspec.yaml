@@ -1,0 +1,37 @@
+name: mission_waypoint_flutter
+description: A Flutter Mission Waypoint Reader application
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dart_mavlink:
+    path: ./dart_mavlink
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  flutter_cache_manager: ^3.4.1
+  cached_network_image: ^3.4.1
+  shared_preferences: ^2.3.2
+  disk_space: ^0.2.1
+  geolocator: ^14.0.2
+  flutter_map_mbtiles: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  assets:
+    - assets/maptiles/5/
+    - assets/maptiles/6/
+    - assets/maptiles/7/
+    - assets/maptiles/8/
+    - assets/maptiles/9/
+    - assets/maptiles/10/
+  uses-material-design: true
